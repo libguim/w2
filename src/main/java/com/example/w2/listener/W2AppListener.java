@@ -3,10 +3,11 @@ package com.example.w2.listener;
 import jakarta.servlet.ServletContext;
 import jakarta.servlet.ServletContextEvent;
 import jakarta.servlet.ServletContextListener;
+import jakarta.servlet.annotation.WebListener;
 import jakarta.servlet.annotation.WebServlet;
 import lombok.extern.java.Log;
 
-@WebServlet
+@WebListener
 @Log
 public class W2AppListener implements ServletContextListener {
 
